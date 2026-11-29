@@ -13,6 +13,7 @@ Required plugins from the [JetBrains Marketplace](https://plugins.jetbrains.com)
 Optional plugins from the [JetBrains Marketplace](https://plugins.jetbrains.com):
 
 - [LazyGit](https://github.com/ckob/lazygit-intellij-plugin)
+- [Harpooner](https://plugins.jetbrains.com/plugin/21796-harpooner)
 
 ## Installation
 
@@ -60,7 +61,6 @@ Potential integrations with LazyVim features:
 - Noice
 - Trouble
 - Mini.diff
-- Harpoon
 - Outline
 - Markdown Preview
 
