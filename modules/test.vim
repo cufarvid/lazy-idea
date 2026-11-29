@@ -19,7 +19,7 @@ nmap <leader>tr <Action>(RunClass)
 if g:is_ide_rider | nmap <leader>tr <Action>(RiderUnitTestRunContextAction) | endif
 
 let g:WhichKeyDesc_test_summary = "<leader>ts Toggle Summary (Neotest)"
-nmap <leader>ts :echo 'Not yet implmented.'<cr>
+nmap <leader>ts :echo 'Not yet implemented.'<cr>
 
 let g:WhichKeyDesc_test_stop = "<leader>tS Stop (Neotest)"
 nmap <leader>tS <Action>(Stop)
@@ -29,11 +29,11 @@ nmap <leader>tt <Action>(RunClass)
 if g:is_ide_rider | nmap <leader>tt <Action>(RiderUnitTestRunContextAction) | endif
 
 let g:WhichKeyDesc_test_all = "<leader>tT Run All Test Files (Neotest)"
-nmap <leader>tT :echo 'Not yet implmented.'<cr>
+nmap <leader>tT :echo 'Not yet implemented.'<cr>
 if g:is_ide_rider | nmap <leader>tT <Action>(RiderUnitTestRunSolutionAction) | endif
 
 let g:WhichKeyDesc_test_watch = "<leader>tw Toggle Watch (Neotest)"
-nmap <leader>tw :echo 'Not yet implmented.'<cr>
+nmap <leader>tw :echo 'Not yet implemented.'<cr>
 
 let g:WhichKeyDesc_test_debug = "<leader>td Debug Nearest"
 nmap <leader>td <Action>(ChooseDebugConfiguration)

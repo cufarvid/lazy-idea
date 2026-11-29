@@ -35,7 +35,7 @@ let g:WhichKeyDesc_git_commits = "<leader>gc Git Log"
 nmap <leader>gc <Action>(Vcs.Show.Log)
 
 let g:WhichKeyDesc_git_status = "<leader>gs Git Status"
-nmap <leader>gs <Action>(Vcs.Show.Log)
+nmap <leader>gs <Action>(ActivateCommitToolWindow)
 
 let g:WhichKeyDesc_git_explorer = "<leader>ge Git Explorer"
 nmap <leader>ge <Action>(ActivateVersionControlToolWindow)
