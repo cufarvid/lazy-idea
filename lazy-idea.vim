@@ -62,5 +62,8 @@ source ~/.lazy-idea/modules/diagnostics.vim
 let g:WhichKeyDesc_leader_tab = "<leader><tab> +tabs"
 source ~/.lazy-idea/modules/tabs.vim
 
+" Optional plugin integrations
+source ~/.lazy-idea/modules/harpoon.vim
+
 " Neovim defaults, smart selection, and misc keymaps
 source ~/.lazy-idea/modules/defaults.vim
