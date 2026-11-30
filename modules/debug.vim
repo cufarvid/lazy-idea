@@ -24,10 +24,10 @@ let g:WhichKeyDesc_debug_step_into = "<leader>di Step Into"
 nmap <leader>di <Action>(StepInto)
 
 let g:WhichKeyDesc_debug_down = "<leader>dj Down"
-nmap <leader>dj <Action>(GotoNextError)
+nmap <leader>dj <Action>(PreviousOccurence)
 
 let g:WhichKeyDesc_debug_up = "<leader>dk Up"
-nmap <leader>dk <Action>(GotoPreviousError)
+nmap <leader>dk <Action>(NextOccurence)
 
 let g:WhichKeyDesc_debug_last = "<leader>dl Run Last"
 nmap <leader>dl <Action>(Debug)
@@ -49,7 +49,7 @@ let g:WhichKeyDesc_debug_repl = "<leader>dr Toggle REPL"
 nmap <leader>dr <Action>(JShell.Console)
 
 let g:WhichKeyDesc_debug_session = "<leader>ds Session"
-nmap <leader>ds :echo 'Not yet implmented.'<cr>
+nmap <leader>ds :echo 'Not yet implemented.'<cr>
 
 let g:WhichKeyDesc_debug_terminate = "<leader>dt Terminate"
 nmap <leader>dt <Action>(Stop)
