@@ -24,10 +24,10 @@ let g:WhichKeyDesc_debug_step_into = "<leader>di Step Into"
 nmap <leader>di <Action>(StepInto)
 
 let g:WhichKeyDesc_debug_down = "<leader>dj Down"
-nmap <leader>dj <Action>(NextOccurence)
+nmap <leader>dj <Action>(PreviousOccurence)
 
 let g:WhichKeyDesc_debug_up = "<leader>dk Up"
-nmap <leader>dk <Action>(PreviousOccurence)
+nmap <leader>dk <Action>(NextOccurence)
 
 let g:WhichKeyDesc_debug_last = "<leader>dl Run Last"
 nmap <leader>dl <Action>(Debug)
