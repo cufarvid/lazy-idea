@@ -43,7 +43,7 @@ nmap <leader>dP <Action>(Pause)
 
 let g:WhichKeyDesc_debug_profiler = "<leader>dp +profiler"
 let g:WhichKeyDesc_debug_profiler_toolwindow = "<leader>dpp Profiler Tool Window"
-nmap <leader>dp <Action>(ActivateProfilerToolWindow)
+nmap <leader>dpp <Action>(ActivateProfilerToolWindow)
 
 let g:WhichKeyDesc_debug_repl = "<leader>dr Toggle REPL"
 nmap <leader>dr <Action>(JShell.Console)
